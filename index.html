@@ -6,8 +6,14 @@
   <meta name="theme-color" content="#100b19">
   <meta name="description" content="LunarMystery — мир тайн, древних сил и фракций Minecraft.">
   <title>Главная — LunarMystery</title>
-  <link rel="stylesheet" href="assets/style.css?v=20261130-footer1">
+  <link rel="stylesheet" href="assets/style.css?v=20261130-online1">
 <!-- navigation refresh 2026-11-30-v3 -->
+<style>
+.server-online{display:flex;align-items:center;justify-content:center;gap:9px;margin:17px auto 0;color:#e8d9f4;font-size:14px;letter-spacing:.03em;text-shadow:0 1px 12px #000}
+.server-online strong{color:#f3c878;font-size:16px;font-variant-numeric:tabular-nums}
+.server-online-dot{width:8px;height:8px;border-radius:50%;background:#75d69b;box-shadow:0 0 10px #75d69b;flex:none}
+.server-online.is-offline .server-online-dot{background:#e18a8a;box-shadow:0 0 10px #e18a8a}
+</style>
 </head>
 <body>
 <header class="site-header-home">
@@ -39,6 +45,11 @@
 <div class="hero-actions">
 
 <a class="btn btn-secondary" href="about.html">Исследовать мир</a>
+<div class="server-online" id="serverOnline" role="status" aria-live="polite">
+  <span class="server-online-dot" aria-hidden="true"></span>
+  <span>Онлайн сервера:</span>
+  <strong id="serverPlayers">Загрузка…</strong>
+</div>
 </div>
 </div>
 </div>
@@ -52,5 +63,31 @@
 </footer>
 <div class="toast" id="toast">IP скопирован</div>
 <script src="assets/script.js?v=20261130-v5" defer></script>
+<script>
+(() => {
+  const output = document.getElementById('serverPlayers');
+  const badge = document.getElementById('serverOnline');
+  const endpoint = 'https://api.mcstatus.io/v2/status/java/lunarmystery.mcmod.ru';
+  async function updateServerOnline() {
+    try {
+      const response = await fetch(endpoint, {cache: 'no-store'});
+      if (!response.ok) throw new Error('Status API unavailable');
+      const data = await response.json();
+      if (!data.online || !data.players || typeof data.players.online !== 'number') throw new Error('Server offline');
+      output.textContent = data.players.max
+        ? data.players.online + ' / ' + data.players.max
+        : String(data.players.online);
+      badge.classList.remove('is-offline');
+      badge.setAttribute('aria-label', 'Игроков онлайн: ' + output.textContent);
+    } catch (error) {
+      output.textContent = 'Недоступен';
+      badge.classList.add('is-offline');
+      badge.setAttribute('aria-label', 'Не удалось получить онлайн сервера');
+    }
+  }
+  updateServerOnline();
+  window.setInterval(updateServerOnline, 60000);
+})();
+</script>
 </body>
 </html>
