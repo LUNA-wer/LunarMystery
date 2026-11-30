@@ -39,7 +39,7 @@ header{background:rgba(12,7,19,.78);border-bottom:1px solid rgba(226,184,255,.2)
  background-image:
  linear-gradient(90deg,rgba(8,5,13,.78),rgba(12,7,18,.38) 52%,rgba(9,5,13,.12)),
  linear-gradient(0deg,#0b0811 0%,rgba(11,8,17,.04) 42%,rgba(11,8,17,.04) 100%),
- url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.png") !important;
+ url("lunarmystery-bg.png") !important;
  background-position:center center !important;
  background-size:cover !important;
  background-repeat:no-repeat !important;
@@ -72,7 +72,7 @@ header{background:rgba(12,7,19,.78);border-bottom:1px solid rgba(226,184,255,.2)
  background-image:
  linear-gradient(90deg,rgba(8,5,13,.48),rgba(12,7,18,.20) 50%,rgba(9,5,13,.08)),
  linear-gradient(0deg,rgba(11,8,17,.42),rgba(11,8,17,.02) 40%),
- url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.png")!important;
+ url("lunarmystery-bg.png")!important;
  background-position:center center!important;
  background-size:100% 100%!important;
  background-repeat:no-repeat!important;
@@ -150,7 +150,7 @@ body.light .social-link{color:#493655!important}
 
 /* Use the original PNG without blur filters or artificial overlays */
 .hero{
- background-image:url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.png")!important;
+ background-image:url("lunarmystery-bg.png")!important;
  background-position:center center!important;
  background-size:cover!important;
  background-repeat:no-repeat!important;
@@ -168,7 +168,7 @@ body.light .social-link{color:#493655!important}
 .hero .moon-orb{display:none!important;opacity:0!important;visibility:hidden!important}
 .hero:before,.hero .stars{display:none!important;opacity:0!important;visibility:hidden!important}
 .hero{
- background-image:url("https://stens1011-del.github.io/LunarMystery/assets/lunarmystery-bg.png")!important;
+ background-image:url("lunarmystery-bg.png")!important;
  background-color:#0b0811!important;
  background-position:center center!important;
  background-size:cover!important;
