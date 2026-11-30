@@ -857,3 +857,26 @@ body>header.site-header-home .wrap.nav{
 footer{padding:21px 0 26px!important;font-size:12px!important}
 footer .footer-inner{gap:14px!important}
 footer .footer-credit{margin-top:4px!important;font-size:10px!important;line-height:1.25!important}
+
+
+/* Support navigation: quieter accent, kept as the far-right item */
+header .navlinks-v3>a.nav-support{
+ order:99!important;flex:0 0 auto!important;
+ min-height:34px!important;padding:7px 11px!important;margin-left:5px!important;
+ color:#d9c8e5!important;background:rgba(160,126,180,.12)!important;
+ border:1px solid rgba(205,174,224,.24)!important;border-radius:9px!important;
+ box-shadow:none!important;font-size:11px!important;font-weight:650!important;
+}
+header .navlinks-v3>a.nav-support:hover{
+ color:#f0e5f7!important;background:rgba(160,126,180,.22)!important;
+ border-color:rgba(205,174,224,.38)!important;box-shadow:none!important;
+}
+@media(max-width:800px){
+ header .navlinks-v3>a.nav-support{order:99!important;margin:5px 0 0!important;min-height:44px!important;padding:10px 14px!important;font-size:14px!important}
+}
+/* Support page: center the heading, copy and panel as one composition */
+#support>.wrap{text-align:center!important}
+#support .section-intro{margin-left:auto!important;margin-right:auto!important}
+#support .panel.about{width:min(760px,100%)!important;margin:0 auto!important;text-align:center!important}
+#support .panel.about h3{margin:12px 0 10px!important}
+#support .panel.about p{max-width:620px;margin:0 auto 20px!important}
