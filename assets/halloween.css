@@ -42,15 +42,3 @@ body.halloween-theme .halloween-story-dialog .xmas-story-number{color:#f3ad6d}
 body.halloween-theme .halloween-story-dialog p{color:#f0e2e9}
 
 
-/* Persistent bat flight layer: stays mounted while event tabs switch */
-.halloween-bats{position:fixed;inset:0;z-index:40;overflow:hidden;pointer-events:none;contain:layout paint}
-.halloween-bats .flying-bat{position:absolute;left:-12vw;top:14vh;display:block;font-size:clamp(22px,3vw,38px);line-height:1;opacity:.82;filter:drop-shadow(0 3px 8px #000b);will-change:transform}
-.halloween-bats .bat-one{top:13vh;animation:bat-flight-one 19s linear -7s infinite}
-.halloween-bats .bat-two{top:29vh;font-size:clamp(17px,2.4vw,30px);animation:bat-flight-two 24s linear -15s infinite}
-.halloween-bats .bat-three{top:48vh;animation:bat-flight-three 21s linear -3s infinite}
-.halloween-bats .bat-four{top:68vh;font-size:clamp(19px,2.5vw,32px);animation:bat-flight-two 27s linear -19s infinite}
-.halloween-bats .bat-five{top:84vh;font-size:clamp(16px,2vw,26px);animation:bat-flight-one 23s linear -11s infinite}
-@keyframes bat-flight-one{0%{transform:translate3d(-12vw,0,0) rotate(-8deg)}25%{transform:translate3d(28vw,5vh,0) rotate(5deg)}55%{transform:translate3d(66vw,-3vh,0) rotate(-4deg)}100%{transform:translate3d(118vw,2vh,0) rotate(8deg)}}
-@keyframes bat-flight-two{0%{transform:translate3d(-14vw,2vh,0) scale(.85) rotate(7deg)}35%{transform:translate3d(38vw,-4vh,0) scale(1.05) rotate(-6deg)}70%{transform:translate3d(83vw,3vh,0) scale(.9) rotate(5deg)}100%{transform:translate3d(120vw,-2vh,0) scale(.95) rotate(-5deg)}}
-@keyframes bat-flight-three{0%{transform:translate3d(-13vw,-2vh,0) scale(1.1)}45%{transform:translate3d(52vw,4vh,0) scale(.9) rotate(9deg)}100%{transform:translate3d(120vw,-3vh,0) scale(1.05) rotate(-8deg)}}
-@media(prefers-reduced-motion:reduce){.halloween-bats .flying-bat{animation:none;left:auto;right:4vw}.halloween-bats .bat-two{top:20vh;right:12vw}.halloween-bats .bat-three{top:35vh;right:20vw}.halloween-bats .bat-four{top:65vh;right:8vw}.halloween-bats .bat-five{top:82vh;right:18vw}}
