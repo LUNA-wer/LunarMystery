@@ -922,3 +922,10 @@ header .brand-mark::before{content:"❄";display:block;color:#f6d58d;font-family
 /* Restore the original LunarMystery sigil in every header; never substitute a snowflake. */
 header .brand-mark svg{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important}
 header .brand-mark::before{content:none!important;display:none!important}
+
+/* Annual collection archive layout */
+.about-collection .collection-season{margin:28px 0 34px;padding:22px;border:1px solid rgba(226,193,128,.2);border-radius:18px;background:rgba(255,255,255,.025)}
+.about-collection .collection-season h3{margin:0 0 16px;color:#ffe5ac;font-size:19px;text-align:left}
+.about-collection .collection-season .xmas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:11px;margin:0}
+.about-collection .xmas-mini{min-width:0}
+.about-collection .xmas-mini span,.about-collection .xmas-mini small{overflow-wrap:anywhere}
