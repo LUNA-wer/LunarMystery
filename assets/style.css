@@ -906,3 +906,15 @@ body .hero .hero-actions.home-hero-actions .btn{min-width:190px!important}
 .server-schedule p{color:var(--muted);margin:0}
 .server-back{display:flex;justify-content:center;margin-top:25px}
 @media(max-width:600px){.server-info-grid{grid-template-columns:1fr}}
+
+/* Clean, centered snowflake mark in the site header */
+header .brand-mark svg{display:none!important}
+header .brand-mark{display:grid!important;place-items:center!important}
+header .brand-mark::before{content:"❄";display:block;color:#f6d58d;font-family:"Segoe UI Symbol","Noto Sans Symbols 2",sans-serif;font-size:27px;line-height:1;transform:none}
+.about-collection{padding:42px 0 58px}
+.about-collection h2{text-align:center;color:#ffe5ac;margin:8px 0 12px}
+.about-collection .section-intro{max-width:720px;margin:0 auto 24px;text-align:center}
+.about-collection .xmas-grid{margin-top:20px}
+.xmas-closed{text-align:center;max-width:720px;margin:55px auto;padding:35px 24px}
+.xmas-closed h1{color:#ffedc5;margin:12px 0}
+.xmas-closed p{color:#e7dfd4;line-height:1.7;margin:0 auto 20px;max-width:560px}
