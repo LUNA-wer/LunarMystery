@@ -69,5 +69,6 @@
 <div class="toast" id="toast">IP скопирован</div>
 <script src="assets/script.js?v=20261202season1" defer></script>
 <script src="assets/collection.js?v=20261202archive3" defer></script>
-<script>document.addEventListener("DOMContentLoaded",()=>{const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const remove=[];while(walker.nextNode()){const node=walker.currentNode;if(node.nodeValue==="\\n"||node.nodeValue==="\\\\n")remove.push(node)}remove.forEach(node=>node.remove())});</script>\n</body>
+<script>document.addEventListener("DOMContentLoaded",()=>{const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);const remove=[];while(walker.nextNode()){const value=walker.currentNode.nodeValue.trim();if(value.charCodeAt(0)===92&&value.slice(1)==="n")remove.push(walker.currentNode)}remove.forEach(node=>node.remove())});</script>
+</body>
 </html>
