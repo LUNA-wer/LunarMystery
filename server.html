@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#100b19">
+  <meta name="description" content="Информация о сервере LunarMystery: онлайн и расписание работы.">
+  <title>О сервере — LunarMystery</title>
+  <link rel="stylesheet" href="assets/style.css?v=20261202-serverinfo1">
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html" aria-label="LunarMystery — главная"><span class="brand-mark" aria-hidden="true">☾</span><span>LUNARMYSTERY</span></a>
+    <nav class="navlinks navlinks-v3" id="navlinks" aria-label="Основная навигация">
+      <a href="index.html">Главная</a>
+      <a href="community.html?v=20261130-v5">Новости</a>
+      <a href="music.html">Музыка</a>
+      <a href="world.html">Игровой мир</a>
+      <a href="team.html">Команда</a>
+      <a href="settings.html">Настройки</a>
+      <a href="about.html">О проекте</a>
+      <a class="nav-cta" href="download.html">Присоединиться ↗</a>
+      <a class="nav-cta nav-support" href="support.html">Поддержать ♥</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-label="Открыть меню">☰</button>
+  </div>
+</header>
+<main>
+<section id="server">
+  <div class="wrap">
+    <div class="section-kicker">LunarMystery • Minecraft</div>
+    <h2>⚜️ О сервере ⚜️</h2>
+    <p class="section-intro">Всё самое важное о нашем игровом мире — название, текущий онлайн и расписание работы.</p>
+    <div class="server-info-grid">
+      <article class="panel server-info-card">
+        <div class="server-info-label">Название сервера</div>
+        <strong>LunarMystery</strong>
+        <p>Мир тайн, древних сил и фракций</p>
+      </article>
+      <article class="panel server-info-card">
+        <div class="server-info-label">Текущий онлайн</div>
+        <strong class="server-live"><span class="server-online-dot" id="serverDot"></span><span id="serverPlayers">Загрузка…</span></strong>
+        <p id="serverStatus" aria-live="polite">Проверяем подключение к серверу</p>
+      </article>
+    </div>
+    <div class="panel server-schedule">
+      <h3>🕒 Расписание работы сервера</h3>
+      <p>Запуск — <strong>10:10 МСК</strong></p>
+      <p>Отключение — <strong>23:30 МСК</strong></p>
+      <p>Время указано по московскому часовому поясу (UTC+3).</p>
+    </div>
+    <div class="server-back"><a class="btn btn-secondary" href="index.html">← На главную</a></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap footer-inner">
+    <div>☾ <strong>LUNARMYSTERY</strong> — даже тьма имеет оттенок розового.<div class="footer-credit">Под контролем <strong>Mafore Entertainment</strong></div></div>
+    <div>Minecraft — товарный знак Mojang Studios. Проект не связан с Mojang или Microsoft.</div>
+  </div>
+</footer>
+<div class="toast" id="toast">IP скопирован</div>
+<script src="assets/script.js?v=20261130-v5" defer></script>
+<script>
+(() => {
+  const output = document.getElementById('serverPlayers');
+  const status = document.getElementById('serverStatus');
+  const dot = document.getElementById('serverDot');
+  const endpoint = 'https://api.mcstatus.io/v2/status/java/lunarmystery.mcmod.ru';
+  async function updateOnline() {
+    try {
+      const response = await fetch(endpoint, {cache:'no-store'});
+      if (!response.ok) throw new Error('API error');
+      const data = await response.json();
+      if (!data.online || !data.players || typeof data.players.online !== 'number') throw new Error('Offline');
+      output.textContent = data.players.max ? data.players.online + ' / ' + data.players.max : String(data.players.online);
+      status.textContent = 'Сервер доступен';
+      dot.style.background = '#75d69b';
+      dot.style.boxShadow = '0 0 10px #75d69b';
+    } catch (error) {
+      output.textContent = 'Недоступен';
+      status.textContent = 'Сервер сейчас не отвечает или выключен';
+      dot.style.background = '#e18a8a';
+      dot.style.boxShadow = '0 0 10px #e18a8a';
+    }
+  }
+  updateOnline();
+  window.setInterval(updateOnline, 60000);
+})();
+</script>
+</body>
+</html>
