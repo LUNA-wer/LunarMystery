@@ -918,3 +918,7 @@ header .brand-mark::before{content:"❄";display:block;color:#f6d58d;font-family
 .xmas-closed{text-align:center;max-width:720px;margin:55px auto;padding:35px 24px}
 .xmas-closed h1{color:#ffedc5;margin:12px 0}
 .xmas-closed p{color:#e7dfd4;line-height:1.7;margin:0 auto 20px;max-width:560px}
+
+/* Restore the original LunarMystery sigil in every header; never substitute a snowflake. */
+header .brand-mark svg{display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important}
+header .brand-mark::before{content:none!important;display:none!important}
