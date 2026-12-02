@@ -880,3 +880,29 @@ header .navlinks-v3>a.nav-support:hover{
 #support .panel.about{width:min(760px,100%)!important;margin:0 auto!important;text-align:center!important}
 #support .panel.about h3{margin:12px 0 10px!important}
 #support .panel.about p{max-width:620px;margin:0 auto 20px!important}
+
+
+/* Home: two centered hero actions */
+body .hero .hero-actions.home-hero-actions{
+  display:flex!important;justify-content:center!important;align-items:center!important;
+  flex-wrap:wrap!important;gap:14px!important;width:100%!important;
+}
+body .hero .hero-actions.home-hero-actions .btn{min-width:190px!important}
+@media(max-width:520px){
+  body .hero .hero-actions.home-hero-actions{flex-direction:column!important;align-items:center!important}
+  body .hero .hero-actions.home-hero-actions .btn{width:min(100%,290px)!important}
+}
+
+/* Server information page */
+.server-info-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:26px}
+.server-info-card{padding:24px;text-align:center}
+.server-info-card .server-info-label{color:var(--gold);font-size:12px;font-weight:900;letter-spacing:.16em;text-transform:uppercase}
+.server-info-card strong{display:block;font-size:clamp(23px,3vw,34px);margin-top:7px;overflow-wrap:anywhere}
+.server-info-card p{color:var(--muted);margin:7px 0 0}
+.server-live{display:inline-flex;align-items:center;justify-content:center;gap:9px}
+.server-live .server-online-dot{display:inline-block}
+.server-schedule{margin-top:18px;padding:24px;text-align:center}
+.server-schedule h3{margin:0 0 8px}
+.server-schedule p{color:var(--muted);margin:0}
+.server-back{display:flex;justify-content:center;margin-top:25px}
+@media(max-width:600px){.server-info-grid{grid-template-columns:1fr}}
