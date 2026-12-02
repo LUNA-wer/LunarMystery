@@ -929,3 +929,8 @@ header .brand-mark::before{content:none!important;display:none!important}
 .about-collection .collection-season .xmas-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(145px,1fr));gap:11px;margin:0}
 .about-collection .xmas-mini{min-width:0}
 .about-collection .xmas-mini span,.about-collection .xmas-mini small{overflow-wrap:anywhere}
+
+/* Archive: season sections span the full content width; only the cards form a grid. */
+#collectionGrid{display:block!important;width:100%!important;max-width:none!important}
+#collectionGrid>.collection-season{display:block!important;width:100%!important;max-width:none!important;box-sizing:border-box!important;margin:28px 0 34px!important}
+#collectionGrid>.collection-season>.xmas-grid{display:grid!important;width:100%!important;grid-template-columns:repeat(auto-fill,minmax(145px,1fr))!important;gap:14px!important}
