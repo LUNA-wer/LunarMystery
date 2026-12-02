@@ -32,3 +32,11 @@ body.halloween-theme .clicker-target{background:radial-gradient(circle at 35% 25
 body.halloween-theme .snow-playfield{background:radial-gradient(ellipse at 50% 100%,#4b245d,#171020);border-color:#b77c4544}
 .ghost-catch{position:absolute;border:0;background:transparent;font-size:28px;cursor:pointer;animation:snow-pop .95s linear forwards}
 @media(max-width:600px){.garden-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* Halloween collectible stories — same interaction as the winter collection */
+body.halloween-theme .halloween-mini-icon{background:radial-gradient(circle at 35% 25%,#ffe4b933,transparent 58%),linear-gradient(145deg,#492451,#38202d);border-color:#d58b59aa;box-shadow:0 7px 20px #0007}
+body.halloween-theme .xmas-mini em{color:#d7b6df}
+body.halloween-theme .halloween-story-dialog{border-color:#d58b59aa;background:radial-gradient(circle at 50% 0%,rgba(154,75,171,.32),transparent 42%),linear-gradient(145deg,#321b3d,#211629 72%,#49251f);box-shadow:0 25px 90px #000c}
+body.halloween-theme .halloween-story-dialog h2{color:#ffe0bd}
+body.halloween-theme .halloween-story-dialog .xmas-story-number{color:#f3ad6d}
+body.halloween-theme .halloween-story-dialog p{color:#f0e2e9}
