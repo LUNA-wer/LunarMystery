@@ -1,0 +1,34 @@
+/* Halloween event palette — separate from the winter event */
+body.halloween-theme{background:radial-gradient(ellipse at 50% -10%,rgba(111,47,145,.28),transparent 42%),radial-gradient(ellipse at 90% 15%,rgba(224,91,24,.16),transparent 35%),linear-gradient(180deg,#160d20,#090911 78%)!important}
+body.halloween-theme header{border-bottom-color:rgba(207,124,56,.4)!important;box-shadow:0 8px 35px #0008,0 1px 18px #8e3fc022!important}
+body.halloween-theme .brand span:last-child{background:linear-gradient(90deg,#ffe2b2,#c58bff,#ff9b48);-webkit-background-clip:text;background-clip:text}
+body.halloween-theme .xmas-page{background:radial-gradient(ellipse at 50% 10%,#57236b44,transparent 48%),radial-gradient(ellipse at 80% 60%,#c6531e22,transparent 40%)}
+body.halloween-theme .xmas-kicker{color:#e6a05d}
+body.halloween-theme .xmas-heading h1{background:linear-gradient(100deg,#ffe0ad,#c68cff,#ff8a36);-webkit-background-clip:text;background-clip:text}
+body.halloween-theme .xmas-heading p,body.halloween-theme .xmas-note{color:#d8cbdc}
+body.halloween-theme .xmas-panel{background:linear-gradient(145deg,#321b3dF2,#1c1425F5);border-color:#b36b493d}
+body.halloween-theme .xmas-stat strong,body.halloween-theme .xmas-status{color:#ffc17d}
+body.halloween-theme .xmas-stat{background:#ffffff09;border-color:#ffffff18}
+body.halloween-theme .xmas-gift .gift-label{color:#ffc17d}
+body.halloween-theme .xmas-gift .gift-icon{filter:drop-shadow(0 0 20px #f0782c77)}
+.halloween-reaper{font-size:clamp(115px,20vw,185px);text-align:center;filter:drop-shadow(0 12px 25px #a84bdb55);line-height:1.2}
+body.halloween-theme .xmas-tab{border-color:#a66bc055;color:#f1e4f7}
+body.halloween-theme .xmas-tab.active{background:linear-gradient(110deg,#d87936,#9c69cb);color:#1b1022;border-color:#e89a52}
+.h-tab-panel{max-width:900px;margin:0 auto 25px}
+.h-tab-panel[hidden]{display:none!important}
+.h-tab-panel h2{text-align:center;color:#ffd2a1;margin:0 0 18px}
+body.halloween-theme .xmas-mini{background:#ffffff09;border-color:#b77c4533}
+body.halloween-theme .xmas-mini span{color:#f5d6b3}
+.garden-stats{text-align:center;color:#ffc17d;font-weight:900;margin:12px}
+.garden-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin:18px 0}
+.garden-plot{min-height:110px;padding:12px 5px;border:1px solid #b77c4544;border-radius:14px;background:#ffffff08;color:#f5d6b3;text-align:center}
+.garden-plot .plant{display:block;font-size:34px;margin-bottom:5px}
+.garden-plot small{display:block;color:#d4b8d9;font-size:11px}
+.garden-plot.ready{border-color:#f39a46;box-shadow:0 0 18px #f0782c33}
+.garden-plot button{margin-top:5px;border:0;border-radius:8px;padding:6px 9px;background:#d87936;color:#211225;font-weight:850;cursor:pointer}
+body.halloween-theme .xmas-btn{background:linear-gradient(110deg,#e58a3d,#bd8ce1);border-color:#d99b69;color:#211225}
+body.halloween-theme .xmas-btn.secondary{background:#ffffff0b;color:#f5e8f8;border-color:#ffffff30}
+body.halloween-theme .clicker-target{background:radial-gradient(circle at 35% 25%,#ffe4b9,#a84c9d 50%,#261633 100%);border-color:#d99b69}
+body.halloween-theme .snow-playfield{background:radial-gradient(ellipse at 50% 100%,#4b245d,#171020);border-color:#b77c4544}
+.ghost-catch{position:absolute;border:0;background:transparent;font-size:28px;cursor:pointer;animation:snow-pop .95s linear forwards}
+@media(max-width:600px){.garden-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
